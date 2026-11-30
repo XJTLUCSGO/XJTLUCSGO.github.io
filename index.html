@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal academic and engineering portfolio of Dongdong Zhang (XJTLUCSGO) at Xi'an Jiaotong-Liverpool University (XJTLU)." />
+  <title>Dongdong Zhang (XJTLUCSGO) | Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>XJTLUCSGO</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#coursework" class="nav-link">CSI205TC</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          &#9776;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">UNDERGRADUATE STUDENT &middot; XJTLU ENTREPRENEUR COLLEGE (TAICANG)</p>
+          <h1>Dongdong Zhang</h1>
+          <p class="subtitle">
+            Academy of Artificial Intelligence and Advanced Technology (AIAT)<br />
+            Xi&rsquo;an Jiaotong-Liverpool University (XJTLU)
+          </p>
+          <p class="lead">
+            Passionate about computer networking, distributed computing, and applied machine learning.
+            Building reliable networked systems, scalable data processing pipelines, and practical AI applications.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="https://github.com/XJTLUCSGO" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub Profile
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>GitHub:</strong> @XJTLUCSGO</span>
+            <span><strong>Location:</strong> Taicang / Suzhou, China</span>
+            <span><strong>Hosted on:</strong> GitHub Pages (HTTPS)</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <img src="assets/avatar.svg" alt="Dongdong Zhang Avatar Emblem" class="avatar-img" />
+            <div class="avatar-badge">Networking &amp; Distributed Computing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="card">
+            <h3>Academic Background</h3>
+            <p>
+              I am an undergraduate student at the <strong>Academy of AI and Advanced Technology (AIAT)</strong>,
+              Xi&rsquo;an Jiaotong-Liverpool University. My coursework focuses on bridging theoretical computer science
+              with hands-on systems engineering&mdash;from low-level TCP/UDP socket programming and packet-level
+              protocol analysis to distributed storage (HDFS) and large-scale analytics (Apache Spark).
+            </p>
+          </div>
+          <div class="card">
+            <h3>Research &amp; Engineering Interests</h3>
+            <ul class="clean-list">
+              <li><strong>Computer Networks:</strong> Transport protocols (TCP/UDP/QUIC), Wireshark traffic inspection, real-time video streaming.</li>
+              <li><strong>Distributed Systems:</strong> MapReduce programming paradigm, Hadoop HDFS, Apache Spark RDD/DataFrame execution.</li>
+              <li><strong>Machine Learning Systems:</strong> Scalable ML pipelines using Apache Spark MLlib and Python data ecosystems.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="networking">Networking</button>
+            <button class="filter-btn" data-filter="distributed">Distributed</button>
+            <button class="filter-btn" data-filter="ml">Machine Learning</button>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="projectGrid">
+          <article class="project-card" data-category="networking">
+            <div class="project-tag">Networking &middot; Python</div>
+            <h3>TCP vs. UDP Video Streaming System</h3>
+            <p>
+              Socket-based real-time video streaming application comparing connection-oriented TCP against
+              MTU-safe fragmented UDP with sliding-window frame reassembly and Wireshark packet analysis.
+            </p>
+            <div class="tech-pills">
+              <span>Python Sockets</span><span>OpenCV</span><span>Wireshark</span><span>TCP/UDP</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="networking">
+            <div class="project-tag">Web &amp; Protocols</div>
+            <h3>GitHub Pages Deployment &amp; Network Analysis</h3>
+            <p>
+              Static portfolio deployed via GitHub Pages with end-to-end DNS resolution, ICMP RTT latency
+              profiling, traceroute hop inspection, and TLS/HTTPS packet dissection.
+            </p>
+            <div class="tech-pills">
+              <span>HTML5/CSS3/JS</span><span>DNS</span><span>ICMP</span><span>HTTPS/TLS</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="distributed">
+            <div class="project-tag">Distributed Computing</div>
+            <h3>MapReduce from Scratch &amp; Hadoop vs. Spark</h3>
+            <p>
+              Implemented the MapReduce programming model in pure Python, followed by a controlled
+              benchmark comparing Hadoop MapReduce and Apache Spark on shared text corpora.
+            </p>
+            <div class="tech-pills">
+              <span>Python</span><span>Hadoop HDFS</span><span>Apache Spark</span><span>MapReduce</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ml">
+            <div class="project-tag">Machine Learning &middot; Big Data</div>
+            <h3>Scalable ML Pipeline with Spark MLlib</h3>
+            <p>
+              End-to-end machine learning workflow in PySpark covering exploratory data analysis,
+              feature engineering, distributed model training, evaluation metrics, and comparative discussion.
+            </p>
+            <div class="tech-pills">
+              <span>PySpark</span><span>Spark MLlib</span><span>Pipelines</span><span>Evaluation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Stack</h2>
+        <div class="skills-grid">
+          <div class="skill-group card">
+            <h3>Programming Languages</h3>
+            <div class="tech-pills">
+              <span>Python</span><span>SQL</span><span>Bash / Shell</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-group card">
+            <h3>Networking &amp; Diagnostics</h3>
+            <div class="tech-pills">
+              <span>Socket Programming</span><span>Wireshark / tshark</span><span>tcpdump</span><span>DNS / HTTP(S)</span><span>ICMP / Traceroute</span>
+            </div>
+          </div>
+          <div class="skill-group card">
+            <h3>Big Data &amp; ML Frameworks</h3>
+            <div class="tech-pills">
+              <span>Apache Hadoop (HDFS)</span><span>Apache Spark</span><span>Spark MLlib</span><span>OpenCV</span><span>NumPy / Matplotlib</span><span>Ubuntu Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSI205TC Highlight Section -->
+    <section class="section section-alt" id="coursework">
+      <div class="container">
+        <h2 class="section-title">CSI205TC Live Page Diagnostics</h2>
+        <div class="card diag-card">
+          <p>
+            This static website serves as the live deployment target for <strong>CSI205TC Coursework Question 2</strong>.
+            The read-only runtime metadata below is populated client-side via the browser DOM API:
+          </p>
+          <div class="diag-grid">
+            <div class="diag-item">
+              <span class="diag-label">Hostname</span>
+              <code id="diagHost">loading...</code>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Protocol</span>
+              <code id="diagProto">loading...</code>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Page Load Time</span>
+              <code id="diagLoad">measuring...</code>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Transport Security</span>
+              <code id="diagSecure">checking...</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="card contact-card">
+          <p>Feel free to connect regarding coursework collaboration, systems research, or open-source projects.</p>
+          <div class="contact-links">
+            <a href="https://github.com/XJTLUCSGO" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              github.com/XJTLUCSGO
+            </a>
+            <a href="mailto:2027886751@qq.com" class="btn btn-outline">
+              Email Contact
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Dongdong Zhang (XJTLUCSGO) &middot; Built for CSI205TC at XJTLU.</p>
+      <a href="#top" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
